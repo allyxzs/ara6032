@@ -1,0 +1,10 @@
+name: ara6032
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Local Commerce Organizer — Record of local commerce prices (ARA 6032, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6032:
+    main: src/main.cr
